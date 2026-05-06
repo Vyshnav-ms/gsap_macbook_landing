@@ -1,7 +1,7 @@
 <div align="center">
-  <br />
+  <!-- <br />
     <img src="public/readme/hero.webp" alt="Project Banner">
-  <br />
+  <br /> -->
 
   <h3 align="center">Apple MacBook Website</h3>
 
